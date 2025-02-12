@@ -60,7 +60,34 @@ src/
 ├── main.ts
 └── App.vue
 ```
-
+## Instruções de Execução 
+### Requerimentos
+* .net 9.0
+* node.js 23.0
+### API
+**Clone o repositorio e navegue até a pasta**
+``` 
+git clone https://github.com/commbeach/Trabalho1_PS
+cd .\Gerenciador_Manutencao\
+```
+**Execute o projeto**
+``` 
+dotnet run
+```
+_Observação:_ utilize o swagger em http://localhost:5143/swagger para ver os endpoints
+### Front-End
+**Clone o repositorio**
+``` 
+git clone https://github.com/OnllyWal/VueFront_PS
+```
+**Instale as Dependências**
+``` 
+npm i
+```
+**Execute o Projeto**
+``` 
+npm run dev
+```
 
 
 
